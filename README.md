@@ -1,1 +1,13 @@
-# student-access-portal
+name: Continuous Integration
+
+on:
+ push:
+  branches: [ "main" ]
+jobs:
+ build:
+  runs-on: ubuntu-latest
+  steps:
+   - name: Checkout repository
+     uses: actions/checkout@v4
+   - name: CI Check
+     run: echo "Continuous Integration Successful"# student-access-portal
